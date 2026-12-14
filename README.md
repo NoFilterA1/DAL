@@ -1,4 +1,4 @@
-![throttle_banner](./assets/banner.png)
+![Device Access Locker](./assets/banner.svg)
 
 # 🔒 Device Access Locker
 ![Throttle Guard](https://img.shields.io/badge/CONTROL-NET-003366?style=for-the-badge&labelColor=111111)
